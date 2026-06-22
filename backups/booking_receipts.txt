@@ -1,0 +1,12 @@
+
+---------------- BOOKING RECEIPT ----------------
+Booking ID : 1
+Guest Name : Nayan
+Hotel Name : Taj Hotel
+Room Type  : Deluxe
+Check In   : 2026-7-23
+Check Out  : 2026-7-25
+Price      : Rs. 2500.00
+Date       : 2026-06-22 11:37:44
+-------------------------------------------------
+

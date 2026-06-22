@@ -1,0 +1,13 @@
+2026-06-22 11:33:42,465 - INFO - package: mysql.connector.plugins
+2026-06-22 11:33:42,466 - INFO - plugin_name: caching_sha2_password
+2026-06-22 11:33:42,466 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-06-22 11:33:42,482 - INFO - New user registered: admin@example.com
+2026-06-22 11:34:26,854 - INFO - New user registered: nayan@example.com
+2026-06-22 11:34:50,747 - INFO - User logged in: admin@example.com
+2026-06-22 11:35:15,192 - INFO - Hotel added: Taj Hotel
+2026-06-22 11:35:58,181 - INFO - Room added: Hotel ID 1, Type Deluxe
+2026-06-22 11:36:08,701 - INFO - User logged out.
+2026-06-22 11:36:23,487 - INFO - User logged in: nayan@example.com
+2026-06-22 11:37:44,712 - INFO - Room booked. Booking ID: 1
+2026-06-22 11:38:03,961 - INFO - Booking cancelled. Booking ID: 1
+2026-06-22 11:38:07,662 - INFO - User logged out.
